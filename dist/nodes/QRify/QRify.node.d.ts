@@ -1,6 +1,6 @@
 import { IExecuteFunctions, INodeExecutionData, INodeType, INodeTypeDescription } from 'n8n-workflow';
-export declare class PaymentGateway implements INodeType {
+export declare class QRify implements INodeType {
     description: INodeTypeDescription;
     execute(this: IExecuteFunctions): Promise<INodeExecutionData[][]>;
 }
-//# sourceMappingURL=PaymentGateway.node.d.ts.map
+//# sourceMappingURL=QRify.node.d.ts.map

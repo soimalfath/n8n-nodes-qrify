@@ -1,22 +1,22 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.PaymentGateway = void 0;
-class PaymentGateway {
+exports.QRify = void 0;
+class QRify {
     constructor() {
         this.description = {
-            displayName: 'Payment Gateway',
-            name: 'paymentGateway',
+            displayName: 'QRify',
+            name: 'qrify',
             group: ['transform'],
             version: 1,
-            description: 'Consume Payment Gateway API',
+            description: 'Generate QR codes and check payment status with QRify API',
             defaults: {
-                name: 'Payment Gateway',
+                name: 'QRify',
             },
             inputs: ["main" /* NodeConnectionType.Main */],
             outputs: ["main" /* NodeConnectionType.Main */],
             credentials: [
                 {
-                    name: 'paymentGatewayApi',
+                    name: 'qrifyApi',
                     required: true,
                 },
             ],
@@ -110,7 +110,7 @@ class PaymentGateway {
         const returnData = [];
         for (let i = 0; i < items.length; i++) {
             const operation = this.getNodeParameter('operation', i);
-            const credentials = await this.getCredentials('paymentGatewayApi');
+            const credentials = await this.getCredentials('qrifyApi');
             if (operation === 'generateQr') {
                 const amount = this.getNodeParameter('amount', i);
                 const qrisId = this.getNodeParameter('qrisId', i);
@@ -148,5 +148,5 @@ class PaymentGateway {
         return [returnData];
     }
 }
-exports.PaymentGateway = PaymentGateway;
-//# sourceMappingURL=PaymentGateway.node.js.map
+exports.QRify = QRify;
+//# sourceMappingURL=QRify.node.js.map

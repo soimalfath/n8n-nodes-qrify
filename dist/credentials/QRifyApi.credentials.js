@@ -1,10 +1,10 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
-exports.PaymentGatewayApi = void 0;
-class PaymentGatewayApi {
+exports.QRifyApi = void 0;
+class QRifyApi {
     constructor() {
-        this.name = 'paymentGatewayApi';
-        this.displayName = 'Payment Gateway API';
+        this.name = 'qrifyApi';
+        this.displayName = 'QRify API';
         this.properties = [
             {
                 displayName: 'API Key',
@@ -15,5 +15,5 @@ class PaymentGatewayApi {
         ];
     }
 }
-exports.PaymentGatewayApi = PaymentGatewayApi;
-//# sourceMappingURL=PaymentGatewayApi.credentials.js.map
+exports.QRifyApi = QRifyApi;
+//# sourceMappingURL=QRifyApi.credentials.js.map

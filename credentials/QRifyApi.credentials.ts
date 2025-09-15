@@ -1,8 +1,8 @@
 import { ICredentialType, INodeProperties } from 'n8n-workflow';
 
-export class PaymentGatewayApi implements ICredentialType {
-	name = 'paymentGatewayApi';
-	displayName = 'Payment Gateway API';
+export class QRifyApi implements ICredentialType {
+	name = 'qrifyApi';
+	displayName = 'QRify API';
 	properties: INodeProperties[] = [
 		{
 			displayName: 'API Key',

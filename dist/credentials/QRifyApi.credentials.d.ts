@@ -1,7 +1,7 @@
 import { ICredentialType, INodeProperties } from 'n8n-workflow';
-export declare class PaymentGatewayApi implements ICredentialType {
+export declare class QRifyApi implements ICredentialType {
     name: string;
     displayName: string;
     properties: INodeProperties[];
 }
-//# sourceMappingURL=PaymentGatewayApi.credentials.d.ts.map
+//# sourceMappingURL=QRifyApi.credentials.d.ts.map

@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-qrify",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "n8n plugin for generate QR code Qris Alternatif payment gateway by qrify.my.id",
   "main": "index.js",
   "author": "soimalfath",
@@ -27,10 +27,10 @@
   "n8n": {
     "n8nNodesApiVersion": 1,
     "credentials": [
-      "dist/credentials/PaymentGatewayApi.credentials.js"
+      "dist/credentials/QRifyApi.credentials.js"
     ],
     "nodes": [
-      "dist/nodes/PaymentGateway/PaymentGateway.node.js"
+      "dist/nodes/QRify/QRify.node.js"
     ]
   },
   "devDependencies": {

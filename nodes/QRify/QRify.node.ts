@@ -8,21 +8,21 @@ import {
 	IHttpRequestMethods,
 } from 'n8n-workflow';
 
-export class PaymentGateway implements INodeType {
+export class QRify implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'Payment Gateway',
-		name: 'paymentGateway',
+		displayName: 'QRify',
+		name: 'qrify',
 		group: ['transform'],
 		version: 1,
-		description: 'Consume Payment Gateway API',
+		description: 'Generate QR codes and check payment status with QRify API',
 		defaults: {
-			name: 'Payment Gateway',
+			name: 'QRify',
 		},
 		inputs: [NodeConnectionType.Main],
 		outputs: [NodeConnectionType.Main],
 		credentials: [
 			{
-				name: 'paymentGatewayApi',
+				name: 'qrifyApi',
 				required: true,
 			},
 		],
@@ -117,7 +117,7 @@ export class PaymentGateway implements INodeType {
 
 		for (let i = 0; i < items.length; i++) {
 			const operation = this.getNodeParameter('operation', i) as string;
-			const credentials = await this.getCredentials('paymentGatewayApi');
+			const credentials = await this.getCredentials('qrifyApi');
 
 			if (operation === 'generateQr') {
 				const amount = this.getNodeParameter('amount', i) as number;
